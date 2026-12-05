@@ -1,0 +1,4 @@
+baseURL = 'https://nylon009.github.io/'
+locale = 'zh-cn'
+title = '随便写一点东西'
+theme = 'PaperMod'
